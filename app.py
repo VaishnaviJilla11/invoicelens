@@ -13,7 +13,7 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
-extractor = InvoiceExtractor(os.getenv("INVOICELENS_DATABASE", "invoicelens.sqlite3"))
+extractor = InvoiceExtractor(os.getenv("INVOICELENS_DATABASE", "/tmp/invoicelens.sqlite3"))
 
 
 class ExtractRequest(BaseModel):

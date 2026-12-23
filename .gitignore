@@ -3,3 +3,4 @@ __pycache__/
 .venv/
 .env
 invoicelens.sqlite3
+.vercel
