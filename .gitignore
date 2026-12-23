@@ -4,3 +4,6 @@ __pycache__/
 .env
 invoicelens.sqlite3
 .vercel
+build/
+*.egg-info/
+.vercel/
