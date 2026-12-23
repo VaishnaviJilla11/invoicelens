@@ -9,7 +9,7 @@ from invoicelens import InvoiceExtractor, SchemaValidationError
 app = FastAPI(title="InvoiceLens", version="0.1.0")
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5175", "http://127.0.0.1:5175"],
+    allow_origins=["*"],
     allow_methods=["*"],
     allow_headers=["*"],
 )

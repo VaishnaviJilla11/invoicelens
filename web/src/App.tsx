@@ -2,7 +2,7 @@ import { useState } from 'react'
 import type { FormEvent } from 'react'
 import './product.css'
 
-const API = 'http://127.0.0.1:8040'
+const API = import.meta.env.VITE_API_BASE_URL || 'http://127.0.0.1:8040'
 
 type Extracted = {
   id: string
